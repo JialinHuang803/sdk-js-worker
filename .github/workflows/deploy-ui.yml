@@ -25,10 +25,20 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - name: Stage GitHub Pages site (preserving /triage/)
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp -a pages-redirect/. _site/
+          if git ls-remote --exit-code --heads origin triage-reports >/dev/null 2>&1; then
+            mkdir -p _site/triage
+            git fetch --depth 1 origin triage-reports
+            git archive FETCH_HEAD | tar -x -C _site/triage
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: pages-redirect
+          path: _site
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -1,0 +1,80 @@
+name: Weekly Triage Report
+
+on:
+  schedule:
+    # Every Thursday at 09:00 UTC+8 (01:00 UTC)
+    - cron: "0 1 * * 4"
+  workflow_dispatch:
+    inputs:
+      window_days:
+        description: "Lookback window in days (default: 7)"
+        required: false
+        default: "7"
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  models: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  generate-and-publish:
+    if: github.repository == 'JialinHuang803/sdk-js-worker' && github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --userconfig .npmrc.example
+      - name: Restore existing triage archive
+        run: |
+          rm -rf triage-archive
+          mkdir -p triage-archive
+          if git ls-remote --exit-code --heads origin triage-reports >/dev/null 2>&1; then
+            git fetch --depth 1 origin triage-reports
+            git archive FETCH_HEAD | tar -x -C triage-archive
+          fi
+      - name: Generate weekly triage report
+        run: npm run triage:report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TRIAGE_OUTPUT_DIR: triage-archive
+          TRIAGE_WINDOW_DAYS: ${{ inputs.window_days || '7' }}
+      - name: Persist triage archive to triage-reports branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          stage_dir="$(mktemp -d)"
+          cp -a triage-archive/. "$stage_dir/"
+          git -C "$stage_dir" init -b triage-reports
+          git -C "$stage_dir" config user.name "github-actions[bot]"
+          git -C "$stage_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$stage_dir" add -A
+          git -C "$stage_dir" commit -m "Update weekly triage report"
+          git -C "$stage_dir" remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git -C "$stage_dir" push --force origin triage-reports
+          rm -rf "$stage_dir"
+      - name: Stage combined GitHub Pages site
+        run: |
+          rm -rf _site
+          mkdir -p _site/triage
+          cp -a pages-redirect/. _site/
+          cp -a triage-archive/. _site/triage/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
