@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2026-12-03",
+    "generatedAt": "2026-12-03T07:17:42.163Z",
+    "windowStart": "2026-11-26T07:17:42.163Z",
+    "windowEnd": "2026-12-03T07:17:42.163Z",
+    "aiMode": "deterministic-fallback",
+    "stats": {
+      "sdkIssues": 7,
+      "typespecIssues": 5,
+      "typespecPrs": 5,
+      "activeEpics": 2
+    }
+  }
+]
