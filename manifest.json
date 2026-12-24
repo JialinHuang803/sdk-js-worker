@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2026-12-24",
+    "generatedAt": "2026-12-24T06:59:12.194Z",
+    "windowStart": "2026-12-17T06:59:12.194Z",
+    "windowEnd": "2026-12-24T06:59:12.194Z",
+    "aiMode": "deterministic-fallback",
+    "stats": {
+      "sdkIssues": 20,
+      "typespecIssues": 8,
+      "typespecPrs": 21,
+      "activeEpics": 5
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T06:51:01.295Z",
+    "windowStart": "2026-12-10T06:51:01.295Z",
+    "windowEnd": "2026-12-17T06:51:01.295Z",
+    "aiMode": "deterministic-fallback",
+    "stats": {
+      "sdkIssues": 7,
+      "typespecIssues": 4,
+      "typespecPrs": 4,
+      "activeEpics": 2
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "generatedAt": "2026-12-10T14:59:22.499Z",
+    "windowStart": "2026-12-03T14:59:22.499Z",
+    "windowEnd": "2026-12-10T14:59:22.499Z",
+    "aiMode": "deterministic-fallback",
+    "stats": {
+      "sdkIssues": 8,
+      "typespecIssues": 11,
+      "typespecPrs": 4,
+      "activeEpics": 2
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "generatedAt": "2026-12-03T07:17:42.163Z",
+    "windowStart": "2026-11-26T07:17:42.163Z",
+    "windowEnd": "2026-12-03T07:17:42.163Z",
+    "aiMode": "deterministic-fallback",
+    "stats": {
+      "sdkIssues": 7,
+      "typespecIssues": 5,
+      "typespecPrs": 5,
+      "activeEpics": 2
+    }
+  }
+]
