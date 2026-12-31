@@ -1,0 +1,933 @@
+{
+  "reportDate": "2026-12-03",
+  "generatedAt": "2026-12-03T07:17:42.163Z",
+  "windowStart": "2026-11-26T07:17:42.163Z",
+  "windowEnd": "2026-12-03T07:17:42.163Z",
+  "sections": [
+    {
+      "repo": "Azure/azure-sdk-for-js",
+      "repoKey": "sdk",
+      "labelFilter": "Mgmt-EngSys, Mgmt",
+      "epicGroups": [
+        {
+          "epic": {
+            "number": 40248,
+            "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+            "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+            "state": "OPEN",
+            "subIssuesTotal": 10,
+            "subIssuesCompleted": 1
+          },
+          "epicItem": null,
+          "items": [
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 40926,
+              "title": "[JS mgmt] How to detect Client name issues for JS ARM package at first beta release stage",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40926",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "JialinHuang803",
+              "assignees": [
+                "JialinHuang803"
+              ],
+              "labels": [
+                "Mgmt-EngSys"
+              ],
+              "createdAt": "2026-11-27T06:31:05Z",
+              "updatedAt": "2026-11-30T08:27:39Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": true,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 40248,
+                "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+                "state": "OPEN",
+                "subIssuesTotal": 10,
+                "subIssuesCompleted": 1
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-11-30T07:20:54Z",
+                  "body": "Client Name Generation Priority in Azure/typespec-azure ( @azure-tools/typespec-ts + TCGC) @azure-tools/typespec-ts does not perform any ARM-specific client renaming (unlike Python's MgmtClient ). The exported client class name ( getClassicalClientName(client) in packages/typespec-ts/src/modular/helpers/naming-helpers…",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/40926#issuecomment-7271630808",
+                  "kind": "comment"
+                },
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-11-30T08:27:39Z",
+                  "body": "Proposal: Standardizing JS ARM Client Naming & First-Beta Validation Based on an audit of all 307 existing @azure/arm- packages in sdk/ : - Generation source : 2. @clientName (112), Swagger / AutoRest (88), 4. @service namespace (76), 1. typespec-title-map (27), 3. @client (4). - Suffix breakdown : ManagementClient (1…",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/40926#issuecomment-7272935333",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Currently the JS emitter trusts TCGC and generates the client with the name TCGC gives us. TCGC uses the service namespace to determine the Client name. However, sometimes these names are not valid. Issue 1 When a new package is onboarding, we would check whether the Client shou…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 40925,
+              "title": "[JS mgmt] Consider general links in generated management SDK READMEs to avoid repeated ignore-links updates",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40925",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "JialinHuang803",
+              "assignees": [
+                "JialinHuang803"
+              ],
+              "labels": [
+                "Mgmt-EngSys"
+              ],
+              "createdAt": "2026-11-27T05:56:11Z",
+              "updatedAt": "2026-11-30T02:59:44Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": true,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 40248,
+                "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+                "state": "OPEN",
+                "subIssuesTotal": 10,
+                "subIssuesCompleted": 1
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [
+                {
+                  "number": 40935,
+                  "title": "[CI] Auto-resolve pnpm-lock.yaml merge conflicts on AutoPRs",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/pull/40935",
+                  "state": "OPEN",
+                  "mergedAt": null
+                }
+              ],
+              "closingIssues": [],
+              "recentComments": [],
+              "bodyExcerpt": "Is your feature request related to a problem? Please describe. Generated JavaScript management SDK READMEs include package-specific npm and Learn API-reference links that may not exist before the package's first release. Consequently, new-package PRs frequently need to add URLs…"
+            }
+          ]
+        }
+      ],
+      "standaloneIssues": [
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 40936,
+          "title": "[js-sdk-release-tool] Detect reordered same-type parameters as a breaking change",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/40936",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "JialinHuang803",
+          "assignees": [
+            "skywing918"
+          ],
+          "labels": [
+            "EngSys",
+            "Mgmt-EngSys"
+          ],
+          "createdAt": "2026-11-30T03:02:18Z",
+          "updatedAt": "2026-12-03T06:49:10Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 40958,
+              "title": "[js-sdk-release-tool] Enhance parameter order detection in function signatures and update changelog generation",
+              "url": "https://github.com/Azure/azure-sdk-for-js/pull/40958",
+              "state": "OPEN",
+              "mergedAt": null
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "github-actions",
+              "createdAt": "2026-11-30T03:06:30Z",
+              "body": "🎯 Agentic Issue Triage Summary: The management SDK changelog tool appears to miss breaking changes when same-typed positional parameters are reordered (e.g. listResourceGroupLevelByRegion in @azure/arm-security ). 📋 Issue Details Package: @azure-tools/js-sdk-release-tools (version unknown) Affected API: changelog ge…",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40936#issuecomment-7267592026",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "- Package Name : @azure-tools/js-sdk-release-tools (changelog tool) - Package Version : Unknown - Operating system : Unknown - [ ] nodejs - version : Unknown - [ ] browser - name/version : N/A - [x] typescript - version : Unknown - Is the bug related to documentation in - [ ] RE…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 40997,
+          "title": "JavaScript: Add service API versions to management-plane SDK changelog",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/40997",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "lirenhe",
+          "assignees": [],
+          "labels": [
+            "Mgmt"
+          ],
+          "createdAt": "2026-12-03T06:01:49Z",
+          "updatedAt": "2026-12-03T06:01:59Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Problem Management-plane SDK customers need a clear way to understand which service REST API versions an SDK package is built upon. Today, JavaScript release notes do not expose this information in a consistent format. Proposal Implement support to add the following line at the…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 40937,
+          "title": "[JS] Prevent unnecessary Copilot comments on ARM SDK PRs",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/40937",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "JialinHuang803",
+          "assignees": [
+            "JialinHuang803"
+          ],
+          "labels": [
+            "EngSys",
+            "Mgmt-EngSys"
+          ],
+          "createdAt": "2026-11-30T05:32:11Z",
+          "updatedAt": "2026-12-01T17:59:37Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "JialinHuang803",
+              "createdAt": "2026-11-30T05:33:10Z",
+              "body": "Investigation: Recurring Copilot Review Comments on ARM AutoPRs (2026-08-30 to 2026-11-30) Analyzed 181 AutoPR @azure-arm- pull requests created in the past three months (2026-08-30 to 2026-11-30). Across these PRs, copilot-pull-request-reviewer posted 243 review threads: - 178 resolved directly by humans with no repl…",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40937#issuecomment-7269775918",
+              "kind": "comment"
+            },
+            {
+              "author": "github-actions",
+              "createdAt": "2026-11-30T05:36:44Z",
+              "body": "🎯 Agentic Issue Triage Summary: Request to update the Copilot reviewer instructions so recurring false-positive comments on auto-generated @azure/arm- AutoPR PRs are suppressed. 📋 Issue Details Package: none (repo tooling: .github/instructions/reviewer/mgmt-sdk.instructions.md ) Affected API: Copilot code review ins…",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40937#issuecomment-7269832743",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "Is your feature request related to a problem? Please describe. Automated management SDK PRs ( [AutoPR @azure-arm- ) frequently receive repetitive Copilot code review comments about known emitter/template patterns or general SDK review rules that do not apply to auto-generated AR…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 40959,
+          "title": "[mgmt] Analyze if we still have un-deprecated track1 packages",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/40959",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "kazrael2119",
+          "assignees": [
+            "kazrael2119",
+            "Copilot"
+          ],
+          "labels": [
+            "Mgmt"
+          ],
+          "createdAt": "2026-12-01T08:42:48Z",
+          "updatedAt": "2026-12-01T17:41:12Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 40960,
+              "title": "[mgmt] Track 1 npm deprecation audit",
+              "url": "https://github.com/Azure/azure-sdk-for-js/pull/40960",
+              "state": "OPEN",
+              "mergedAt": null
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "github-actions",
+              "createdAt": "2026-12-01T08:49:11Z",
+              "body": "🎯 Agentic Issue Triage Summary: Internal tracking task to audit \\ 130 @azure/arm- packages and determine whether older track1 versions on npm remain un-deprecated. 📋 Issue Details Package: Many @azure/arm- packages (span dozens of services) Affected API: N/A (npm package deprecation status) Scenarios: - For each lis…",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40959#issuecomment-7305826920",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "| pacakge name | first track2 version | |---|---| | @azure/arm-advisor | 3.0.0 | | @azure/arm-analysisservices | 4.0.0 | | @azure/arm-apimanagement | 8.0.0 | | @azure/arm-appconfiguration | 3.0.0 | | @azure/arm-appservice | 10.0.0 | | @azure/arm-appservice-profile-2020-09-01-hyb…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 37420,
+          "title": "Move JavaScript SDK samples (management-plane and data-plane) to a centralized repository",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/37420",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "MaryGao",
+          "assignees": [
+            "MaryGao",
+            "v-jiaodi"
+          ],
+          "labels": [
+            "EngSys",
+            "Client",
+            "Mgmt"
+          ],
+          "createdAt": "2026-03-02T04:12:45Z",
+          "updatedAt": "2026-12-03T06:27:00Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "MaryGao",
+              "createdAt": "2026-12-03T06:26:00Z",
+              "body": "@v-jiaodi Could you help verify what is the new format with new example cases? Thanks! - https://github.com/Azure/azure-rest-api-specs/tree/main/specification/commerce/resource-manager/Microsoft.Commerce/Commerce - https://github.com/Azure/azure-rest-api-specs/tree/main/specification/communitytraining/resource-manager…",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/37420#issuecomment-7369827936",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "Today, JavaScript SDK samples (both management-plane and data-plane) live inside the azure-sdk-for-js repository and are tightly coupled with SDK release and post-release automation. This has led to several ongoing challenges: - Sample publishing is coupled with SDK version bump…"
+        }
+      ],
+      "pullRequests": [],
+      "stats": {
+        "totalIssues": 7,
+        "newIssues": 6,
+        "updatedIssues": 1,
+        "closedIssues": 0,
+        "totalPrs": 0,
+        "newPrs": 0,
+        "mergedPrs": 0,
+        "closedPrs": 0,
+        "openPrs": 0,
+        "activeEpics": 1
+      }
+    },
+    {
+      "repo": "Azure/typespec-azure",
+      "repoKey": "typespec",
+      "labelFilter": "emitter:typescript",
+      "epicGroups": [
+        {
+          "epic": {
+            "number": 5996,
+            "title": "[epic] Integrate TCGC LRO and auth changes into emitters and remove SDK customization",
+            "url": "https://github.com/Azure/typespec-azure/issues/5996",
+            "state": "OPEN",
+            "subIssuesTotal": 7,
+            "subIssuesCompleted": 0
+          },
+          "epicItem": null,
+          "items": [
+            {
+              "repo": "Azure/typespec-azure",
+              "repoKey": "typespec",
+              "kind": "issue",
+              "number": 6141,
+              "title": "[typespec-ts] Support paired endpoint/OAuth serviceConfigurations and Spector tests",
+              "url": "https://github.com/Azure/typespec-azure/issues/6141",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "tadelesh",
+              "assignees": [
+                "MaryGao"
+              ],
+              "labels": [
+                "feature",
+                "emitter:typescript"
+              ],
+              "createdAt": "2026-11-23T06:39:40Z",
+              "updatedAt": "2026-11-30T09:05:43Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 5996,
+                "title": "[epic] Integrate TCGC LRO and auth changes into emitters and remove SDK customization",
+                "url": "https://github.com/Azure/typespec-azure/issues/5996",
+                "state": "OPEN",
+                "subIssuesTotal": 7,
+                "subIssuesCompleted": 0
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [
+                {
+                  "number": 6099,
+                  "title": "[JS/TS] Support TCGC serviceConfigurations and add Spector test",
+                  "url": "https://github.com/Azure/typespec-azure/pull/6099",
+                  "state": "OPEN",
+                  "mergedAt": null
+                }
+              ],
+              "closingIssues": [],
+              "recentComments": [],
+              "bodyExcerpt": "Tracking: 5996 (Background: 5537, 6189) Goal Support TCGC's paired service endpoint and authentication configurations ( client.clientInitialization.serviceConfigurations from @azureServiceConfigurations , introduced in 5710, and the service-level extensible serviceConfigurations…"
+            }
+          ]
+        }
+      ],
+      "standaloneIssues": [
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 6185,
+          "title": "[Copilot] Verify and implement Spector tests for 2 scenario groups",
+          "url": "https://github.com/Azure/typespec-azure/issues/6185",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "author": "github-actions",
+          "assignees": [
+            "kazrael2119",
+            "JialinHuang803"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-30T01:17:22Z",
+          "updatedAt": "2026-11-30T03:25:40Z",
+          "closedAt": "2026-11-30T03:25:40Z",
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Task: Verify and Implement Spector Integration Tests Use the typespec-ts-add-spector-test skill to attempt every scenario listed below. Not-implemented scenario groups: - Azure Core Authentication Configurations (2 scenarios: defaultConfiguration, governmentConfiguration) - Azur…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 6177,
+          "title": "[typespec-ts] Consume TCGC LRO status metadata and operation ID",
+          "url": "https://github.com/Azure/typespec-azure/issues/6177",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "JialinHuang803",
+          "assignees": [
+            "JialinHuang803"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-26T09:03:20Z",
+          "updatedAt": "2026-11-26T09:04:37Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Clear and concise description of the problem The TypeScript emitter needs to consume the TCGC LRO metadata introduced for @lroStatusMetadata , propertySegments , and @lroOperationId so generated JavaScript/TypeScript LRO pollers expose this information without handwritten SDK cu…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 6128,
+          "title": "[typespec-ts] Preserve `_`-prefixed exact names for extensible enum unions",
+          "url": "https://github.com/Azure/typespec-azure/issues/6128",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "kazrael2119",
+          "assignees": [
+            "kazrael2119"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-18T09:37:58Z",
+          "updatedAt": "2026-12-01T07:05:32Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 6129,
+              "title": "[typespec-ts] Preserve leading underscores in exact model names",
+              "url": "https://github.com/Azure/typespec-azure/pull/6129",
+              "state": "OPEN",
+              "mergedAt": null
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "kazrael2119",
+              "createdAt": "2026-12-01T06:54:40Z",
+              "body": "Background we will test 4 cases about enable/disable and rename Union as different/same names with prefix . here is the typespec codes which we will test: typespec code: [code] case1: Enable Experimental extensible enums & rename Union as a different name with prefix repro playground in this case, emitter can't genera…",
+              "url": "https://github.com/Azure/typespec-azure/issues/6128#issuecomment-7303424853",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "Description When experimental-extensible-enums is enabled, using exact() to rename an enum union to a name with an prefix causes the generated TypeScript code to be incorrect. The generated name does not preserve the leading , which can make declarations or references inconsiste…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 5313,
+          "title": "[typespec-ts] Spector Coverage Report",
+          "url": "https://github.com/Azure/typespec-azure/issues/5313",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "JialinHuang803",
+          "assignees": [
+            "JialinHuang803"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-08-26T08:20:12Z",
+          "updatedAt": "2026-11-30T03:27:17Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 6091,
+              "title": "Add TypeScript Spector coverage for ARM examples",
+              "url": "https://github.com/Azure/typespec-azure/pull/6091",
+              "state": "MERGED",
+              "mergedAt": "2026-11-25T03:23:04Z"
+            },
+            {
+              "number": 6033,
+              "title": "Report blockers for LRO metadata Spector coverage",
+              "url": "https://github.com/Azure/typespec-azure/pull/6033",
+              "state": "CLOSED",
+              "mergedAt": null
+            },
+            {
+              "number": 5916,
+              "title": "[typespec-ts] Fix Spector report links for dynamically registered groups",
+              "url": "https://github.com/Azure/typespec-azure/pull/5916",
+              "state": "MERGED",
+              "mergedAt": "2026-11-06T02:20:32Z"
+            },
+            {
+              "number": 5833,
+              "title": "Add Spector coverage for 16 discriminated union extends scenarios",
+              "url": "https://github.com/Azure/typespec-azure/pull/5833",
+              "state": "MERGED",
+              "mergedAt": "2026-11-05T10:18:28Z"
+            },
+            {
+              "number": 5571,
+              "title": "Add Spector coverage for API-version override and void response replacement",
+              "url": "https://github.com/Azure/typespec-azure/pull/5571",
+              "state": "MERGED",
+              "mergedAt": "2026-09-30T15:41:29Z"
+            },
+            {
+              "number": 5411,
+              "title": "Add TypeScript Spector coverage for multipart and optional response bodies",
+              "url": "https://github.com/Azure/typespec-azure/pull/5411",
+              "state": "MERGED",
+              "mergedAt": "2026-09-07T10:56:52Z"
+            },
+            {
+              "number": 5343,
+              "title": "Add TypeScript Spector coverage for model visibility and operation groups",
+              "url": "https://github.com/Azure/typespec-azure/pull/5343",
+              "state": "MERGED",
+              "mergedAt": "2026-08-31T03:35:03Z"
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "github-actions",
+              "createdAt": "2026-11-30T01:17:25Z",
+              "body": "🤖 Task issue 6185 has been created for 2 not-implemented scenario groups.",
+              "url": "https://github.com/Azure/typespec-azure/issues/5313#issuecomment-7266010018",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "[typespec-ts] Spector Coverage Report — 2026-11-30 Auto-generated by the typespec-ts / Spector Coverage Report workflow. Summary | Package | Version | Total | ✅ Pass | ❌ Fail | 🔲 Not Implemented | Coverage | |---------|---------|------:|--------:|--------:|--------------------:…"
+        }
+      ],
+      "pullRequests": [
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6106,
+          "title": "[emitters] Add Java, Python, and TS Spector coverage for @clientLroResult",
+          "url": "https://github.com/Azure/typespec-azure/pull/6106",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "JiaqiZhang-Dev",
+          "assignees": [],
+          "labels": [
+            "lib:azure-http-specs",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java"
+          ],
+          "createdAt": "2026-11-17T06:55:12Z",
+          "updatedAt": "2026-12-02T03:46:26Z",
+          "closedAt": "2026-12-02T03:46:13Z",
+          "mergedAt": "2026-12-02T03:46:13Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "weidongxu-microsoft",
+              "createdAt": "2026-11-27T03:14:31Z",
+              "body": "Agent update — Java E2E Generated the Java client from this PR's scenarios at 79a2769 using TCGC 0.75.0-dev.4 and Azure.Core 0.75.0-dev.2 . Ran LroResultTests against the PR's Spector mocks: 8 passed , and Spector marked all four scenarios as passing. - Success: sync and async return the complete Job by default and Jo…",
+              "url": "https://github.com/Azure/typespec-azure/pull/6106#issuecomment-7208823110",
+              "kind": "comment"
+            },
+            {
+              "author": "iscai-msft",
+              "createdAt": "2026-11-30T17:07:24Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6106#pullrequestreview-6116784512",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            },
+            {
+              "author": "l0lawrence",
+              "createdAt": "2026-11-30T17:27:36Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6106#pullrequestreview-6117123565",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            },
+            {
+              "author": "JialinHuang803",
+              "createdAt": "2026-12-01T05:10:10Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6106#pullrequestreview-6125500271",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Follow-up PR for 5837 and @alzimmermsft's review feedback. Context - The initial azure/client-generator-core/lro/result Spector spec and positive tests landed on main in 5837. - Added negative/error-state LRO scenarios ( createDefaultFailure and createClientResultFailure , polli…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6220,
+          "title": "update recorder helpers to ignore api-version in generated SDK tests",
+          "url": "https://github.com/Azure/typespec-azure/pull/6220",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "skywing918",
+          "assignees": [],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-12-03T05:37:14Z",
+          "updatedAt": "2026-12-03T05:54:43Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 40801,
+              "title": "[JS] Ignore api-version checking when recording tests",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40801",
+              "state": "OPEN",
+              "parentEpic": {
+                "number": 40248,
+                "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+                "state": "OPEN",
+                "subIssuesTotal": 10,
+                "subIssuesCompleted": 1
+              }
+            }
+          ],
+          "recentComments": [
+            {
+              "author": "github-actions",
+              "createdAt": "2026-12-03T05:40:07Z",
+              "body": "All changed packages have been documented. - :white check mark: @azure-tools/typespec-ts Show changes @azure-tools/typespec-ts - fix ✏️ Generated TypeScript SDK tests now import their recorder helper correctly. Both generated recorder helpers ignore api-version when matching playback requests.",
+              "url": "https://github.com/Azure/typespec-azure/pull/6220#issuecomment-7368984268",
+              "kind": "comment"
+            },
+            {
+              "author": "github-actions",
+              "createdAt": "2026-12-03T05:43:39Z",
+              "body": "📦 Package size report ✅ No notable package size changes compared to the base branch. 14 package(s) with no notable change | Package | Packed (base → head) | Δ Packed | Unpacked (base → head) | Δ Unpacked | | --- | --- | --- | --- | --- | | @azure-tools/typespec-ts | 553.52 KB → 553.70 KB | +177 B (+0.0%) | 2.77 MB →…",
+              "url": "https://github.com/Azure/typespec-azure/pull/6220#issuecomment-7369047337",
+              "kind": "comment"
+            },
+            {
+              "author": "pkg-pr-new",
+              "createdAt": "2026-12-03T05:45:13Z",
+              "body": "Open in StackBlitz [code] commit: 443e428",
+              "url": "https://github.com/Azure/typespec-azure/pull/6220#issuecomment-7369075382",
+              "kind": "comment"
+            },
+            {
+              "author": "azure-sdk-automation",
+              "createdAt": "2026-12-03T05:54:43Z",
+              "body": "You can try these changes here | 🛝 Playground|🌐 Website | | ---|--- |",
+              "url": "https://github.com/Azure/typespec-azure/pull/6220#issuecomment-7369247893",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "fixes: https://github.com/Azure/azure-sdk-for-js/issues/40801 This pull request improves the TypeScript SDK generator's handling of test recorder helpers, ensuring that generated SDK tests ignore the api-version query parameter during playback. It also refactors the emission pro…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6099,
+          "title": "[JS/TS] Support TCGC serviceConfigurations and add Spector test",
+          "url": "https://github.com/Azure/typespec-azure/pull/6099",
+          "state": "OPEN",
+          "isDraft": true,
+          "author": "tadelesh",
+          "assignees": [
+            "MaryGao"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-16T12:51:21Z",
+          "updatedAt": "2026-12-03T06:38:22Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 6141,
+              "title": "[typespec-ts] Support paired endpoint/OAuth serviceConfigurations and Spector tests",
+              "url": "https://github.com/Azure/typespec-azure/issues/6141",
+              "state": "OPEN",
+              "parentEpic": {
+                "number": 5996,
+                "title": "[epic] Integrate TCGC LRO and auth changes into emitters and remove SDK customization",
+                "url": "https://github.com/Azure/typespec-azure/issues/5996",
+                "state": "OPEN",
+                "subIssuesTotal": 7,
+                "subIssuesCompleted": 0
+              }
+            }
+          ],
+          "recentComments": [
+            {
+              "author": "MaryGao",
+              "createdAt": "2026-12-03T06:36:27Z",
+              "body": "Submitted review (COMMENTED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6099#pullrequestreview-6164800026",
+              "kind": "review",
+              "reviewState": "COMMENTED"
+            },
+            {
+              "author": "MaryGao",
+              "createdAt": "2026-12-03T06:38:21Z",
+              "body": "Tracking the TCGC audience metadata dependency: this PR already implements paired endpoint/OAuth configuration support using the metadata from 5710. However, the full 6141 scope also requires consuming the shared serviceConfigurations.audience definition and naming overrides being added in 6189 / 6190, rather than der…",
+              "url": "https://github.com/Azure/typespec-azure/pull/6099#issuecomment-7370061592",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "Summary Consume clientInitialization.serviceConfigurations ( @azureServiceConfigurations from 5710) in @azure-tools/typespec-ts and add Spector e2e test coverage for azure/core/authentication/configurations . Closes 6141 Part of 5996 Part of 5537 Generated SDK Surface & Behavior…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6129,
+          "title": "[typespec-ts] Preserve leading underscores in exact model names",
+          "url": "https://github.com/Azure/typespec-azure/pull/6129",
+          "state": "OPEN",
+          "isDraft": true,
+          "author": "kazrael2119",
+          "assignees": [],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-18T09:49:45Z",
+          "updatedAt": "2026-11-30T08:32:35Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 6128,
+              "title": "[typespec-ts] Preserve `_`-prefixed exact names for extensible enum unions",
+              "url": "https://github.com/Azure/typespec-azure/issues/6128",
+              "state": "OPEN",
+              "parentEpic": null
+            }
+          ],
+          "recentComments": [],
+          "bodyExcerpt": "fixes https://github.com/Azure/typespec-azure/issues/6128"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 5822,
+          "title": "[typespec-ts] remove `$DO_NOT_NORMALIZE$` for typespec-ts",
+          "url": "https://github.com/Azure/typespec-azure/pull/5822",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "kazrael2119",
+          "assignees": [
+            "MaryGao"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-10-23T08:37:56Z",
+          "updatedAt": "2026-11-30T07:07:18Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 5807,
+              "title": "[typespec-ts] remove `$DO_NOT_NORMALIZE$` logic for typespec-ts emitter",
+              "url": "https://github.com/Azure/typespec-azure/issues/5807",
+              "state": "OPEN",
+              "parentEpic": null
+            }
+          ],
+          "recentComments": [
+            {
+              "author": "microsoft-github-policy-service",
+              "createdAt": "2026-11-27T13:31:25Z",
+              "body": "Hi @@kazrael2119. Your PR has had no update for 14 days and it is marked as a stale PR. If it is not updated within 14 days, the PR will automatically be closed. The stale label is removed automatically when you update or comment on your PR, or when a maintainer reviews it. You can also remove the label manually.",
+              "url": "https://github.com/Azure/typespec-azure/pull/5822#issuecomment-7219584565",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "fixes https://github.com/Azure/typespec-azure/issues/5807"
+        }
+      ],
+      "stats": {
+        "totalIssues": 5,
+        "newIssues": 2,
+        "updatedIssues": 3,
+        "closedIssues": 1,
+        "totalPrs": 5,
+        "newPrs": 1,
+        "mergedPrs": 1,
+        "closedPrs": 0,
+        "openPrs": 4,
+        "activeEpics": 1
+      }
+    }
+  ],
+  "summaries": {
+    "executiveSummary": [
+      "Azure/azure-sdk-for-js (Mgmt-EngSys, Mgmt): 7 active issues (6 new, 1 updated, 0 closed) across 1 epic.",
+      "Azure/typespec-azure (emitter:typescript): 5 active issues (2 new, 1 closed) and 5 PRs (1 merged, 1 new, 4 open).",
+      "Notable merged PRs: #6106 ([emitters] Add Java, Python, and TS Spector coverage for @clientLroResult)."
+    ],
+    "itemSummaries": {
+      "Azure/azure-sdk-for-js#40926": "New issue filed by @JialinHuang803. 2 recent updates; latest from @JialinHuang803: Proposal: Standardizing JS ARM Client Naming & First-Beta Validation Based on an audit of all 307 existing @azure/arm- packages in sdk/ : - Generation source : 2. @clientName (112), Swagger / AutoRest (88), 4. @service namespace (76), 1. typespec-title-map (27), 3. @client (4). - Suffix breakdown : ManagementClient (1…",
+      "Azure/azure-sdk-for-js#40925": "New issue filed by @JialinHuang803. Linked PR: #40935 (open). Is your feature request related to a problem? Please describe. Generated JavaScript management SDK READMEs include package-specific npm and Learn API-reference links that may not exist before the package's first release. Consequently, new-package PRs frequently need to add URLs…",
+      "Azure/azure-sdk-for-js#40936": "New issue filed by @JialinHuang803. Linked PR: #40958 (open). Latest from @github-actions: 🎯 Agentic Issue Triage Summary: The management SDK changelog tool appears to miss breaking changes when same-typed positional parameters are reordered (e.g. listResourceGroupLevelByRegion in @azure/arm-security ). 📋 Issue Details Package: @azure-tools/js-sdk-release-tools (version unknown) Affected API: changelog ge…",
+      "Azure/azure-sdk-for-js#40997": "New issue filed by @lirenhe. Problem Management-plane SDK customers need a clear way to understand which service REST API versions an SDK package is built upon. Today, JavaScript release notes do not expose this information in a consistent format. Proposal Implement support to add the following line at the…",
+      "Azure/azure-sdk-for-js#40937": "New issue filed by @JialinHuang803. 2 recent updates; latest from @JialinHuang803: Investigation: Recurring Copilot Review Comments on ARM AutoPRs (2026-08-30 to 2026-11-30) Analyzed 181 AutoPR @azure-arm- pull requests created in the past three months (2026-08-30 to 2026-11-30). Across these PRs, copilot-pull-request-reviewer posted 243 review threads: - 178 resolved directly by humans with no repl…",
+      "Azure/azure-sdk-for-js#40959": "New issue filed by @kazrael2119. Linked PR: #40960 (open). Latest from @github-actions: 🎯 Agentic Issue Triage Summary: Internal tracking task to audit \\ 130 @azure/arm- packages and determine whether older track1 versions on npm remain un-deprecated. 📋 Issue Details Package: Many @azure/arm- packages (span dozens of services) Affected API: N/A (npm package deprecation status) Scenarios: - For each lis…",
+      "Azure/azure-sdk-for-js#37420": "Updated this week. Latest from @MaryGao: @v-jiaodi Could you help verify what is the new format with new example cases? Thanks! - https://github.com/Azure/azure-rest-api-specs/tree/main/specification/commerce/resource-manager/Microsoft.Commerce/Commerce - https://github.com/Azure/azure-rest-api-specs/tree/main/specification/communitytraining/resource-manager…",
+      "Azure/typespec-azure#6141": "Updated this week. Linked PR: #6099 (open).",
+      "Azure/typespec-azure#6185": "Opened and closed this week by @github-actions. Task: Verify and Implement Spector Integration Tests Use the typespec-ts-add-spector-test skill to attempt every scenario listed below. Not-implemented scenario groups: - Azure Core Authentication Configurations (2 scenarios: defaultConfiguration, governmentConfiguration) - Azur…",
+      "Azure/typespec-azure#6177": "New issue filed by @JialinHuang803. Clear and concise description of the problem The TypeScript emitter needs to consume the TCGC LRO metadata introduced for @lroStatusMetadata , propertySegments , and @lroOperationId so generated JavaScript/TypeScript LRO pollers expose this information without handwritten SDK cu…",
+      "Azure/typespec-azure#6128": "Updated this week. Linked PR: #6129 (open). Latest from @kazrael2119: Background we will test 4 cases about enable/disable and rename Union as different/same names with prefix . here is the typespec codes which we will test: typespec code: [code] case1: Enable Experimental extensible enums & rename Union as a different name with prefix repro playground in this case, emitter can't genera…",
+      "Azure/typespec-azure#5313": "Updated this week. Linked PRs: #6091 (merged), #6033 (closed), #5916 (merged). Latest from @github-actions: 🤖 Task issue 6185 has been created for 2 not-implemented scenario groups.",
+      "Azure/typespec-azure#6106": "Merged this week by @JiaqiZhang-Dev. 4 recent updates; latest from @JialinHuang803: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6220": "Opened this week by @skywing918. 4 recent updates; latest from @pkg-pr-new: Open in StackBlitz [code] commit: 443e428",
+      "Azure/typespec-azure#6099": "Active draft PR by @tadelesh. 2 recent updates; latest from @MaryGao: Tracking the TCGC audience metadata dependency: this PR already implements paired endpoint/OAuth configuration support using the metadata from 5710. However, the full 6141 scope also requires consuming the shared serviceConfigurations.audience definition and naming overrides being added in 6189 / 6190, rather than der…",
+      "Azure/typespec-azure#6129": "Active draft PR by @kazrael2119.",
+      "Azure/typespec-azure#5822": "Active PR by @kazrael2119. Latest from @microsoft-github-policy-service: Hi @@kazrael2119. Your PR has had no update for 14 days and it is marked as a stale PR. If it is not updated within 14 days, the PR will automatically be closed. The stale label is removed automatically when you update or comment on your PR, or when a maintainer reviews it. You can also remove the label manually."
+    },
+    "aiMode": "deterministic-fallback",
+    "aiModel": null,
+    "aiNote": "GitHub Models call failed (Unexpected token 'O', \"OK\r\n\" is not valid JSON); used deterministic fallback."
+  }
+}

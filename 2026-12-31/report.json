@@ -1,0 +1,1503 @@
+{
+  "reportDate": "2026-12-31",
+  "generatedAt": "2026-12-31T07:39:14.060Z",
+  "windowStart": "2026-12-24T07:39:14.060Z",
+  "windowEnd": "2026-12-31T07:39:14.060Z",
+  "sections": [
+    {
+      "repo": "Azure/azure-sdk-for-js",
+      "repoKey": "sdk",
+      "labelFilter": "Mgmt-EngSys, Mgmt",
+      "epicGroups": [
+        {
+          "epic": {
+            "number": 41193,
+            "title": "[Epic] Any tooling issues found by triage agent",
+            "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+            "state": "OPEN",
+            "subIssuesTotal": 12,
+            "subIssuesCompleted": 8
+          },
+          "epicItem": null,
+          "items": [
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41207,
+              "title": "[Tooling] The reviewer identified a missing required element in the changelog: PR or issue links...",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41207",
+              "state": "CLOSED",
+              "stateReason": "NOT_PLANNED",
+              "author": "MaryGao",
+              "assignees": [],
+              "labels": [
+                "Mgmt"
+              ],
+              "createdAt": "2026-12-22T11:01:43Z",
+              "updatedAt": "2026-12-28T02:30:14Z",
+              "closedAt": "2026-12-28T02:30:14Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [],
+              "bodyExcerpt": "Tracked as a sub-issue of Azure/azure-sdk-for-js 41193. Source Finding - Scope: Mgmt (JS Management-Plane AutoPR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/40317 discussion r4445617788 ( review comment:4445617788 , source= copilot-code-review ) - Path: sdk…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41204,
+              "title": "[Tooling] Reviewer noted that the pnpm-lock.yaml file needs to be re-generated after merging the...",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41204",
+              "state": "CLOSED",
+              "stateReason": "NOT_PLANNED",
+              "author": "MaryGao",
+              "assignees": [],
+              "labels": [
+                "Mgmt"
+              ],
+              "createdAt": "2026-12-22T10:50:21Z",
+              "updatedAt": "2026-12-28T02:29:33Z",
+              "closedAt": "2026-12-28T02:29:30Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [],
+              "bodyExcerpt": "Tracked as a sub-issue of Azure/azure-sdk-for-js 41193. Source Finding - Scope: Mgmt (JS Management-Plane AutoPR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/40030 discussion r4124952378 ( review comment:4124952378 , source= human ) - Path: pnpm-lock.yaml:11…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41203,
+              "title": "[Review Agent - CCR] Review guidance should clarify that live samples in 'samples-dev' and 'samples/v1-beta'...",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41203",
+              "state": "CLOSED",
+              "stateReason": "NOT_PLANNED",
+              "author": "MaryGao",
+              "assignees": [],
+              "labels": [
+                "Mgmt"
+              ],
+              "createdAt": "2026-12-22T10:50:09Z",
+              "updatedAt": "2026-12-28T02:29:17Z",
+              "closedAt": "2026-12-28T02:29:17Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [],
+              "bodyExcerpt": "Tracked as a sub-issue of Azure/azure-sdk-for-js 41193. Source Finding - Scope: Mgmt (JS Management-Plane AutoPR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/40030 discussion r4089432143 ( review comment:4089432143 , source= copilot-code-review ) - Review Sy…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41202,
+              "title": "[Tooling] The package.json publish whitelist omits CHANGELOG.md, meaning consumers will not see r...",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41202",
+              "state": "CLOSED",
+              "stateReason": "NOT_PLANNED",
+              "author": "MaryGao",
+              "assignees": [],
+              "labels": [
+                "Mgmt"
+              ],
+              "createdAt": "2026-12-22T10:49:40Z",
+              "updatedAt": "2026-12-28T02:27:03Z",
+              "closedAt": "2026-12-28T02:27:03Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-12-28T02:27:03Z",
+                  "body": "This is by design and we didn't find any similar comments after that.",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41202#issuecomment-8136710588",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Tracked as a sub-issue of Azure/azure-sdk-for-js 41193. Source Finding - Scope: Mgmt (JS Management-Plane AutoPR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/40030 discussion r4064250070 ( review comment:4064250070 , source= copilot-code-review ) - Path: sdk…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41200,
+              "title": "[Tooling] MaryGao requested that the ignore link issue in 'eng/ignore-links.txt' be auto-resolved...",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41200",
+              "state": "CLOSED",
+              "stateReason": "DUPLICATE",
+              "author": "MaryGao",
+              "assignees": [],
+              "labels": [
+                "Mgmt"
+              ],
+              "createdAt": "2026-12-22T10:46:54Z",
+              "updatedAt": "2026-12-28T02:25:10Z",
+              "closedAt": "2026-12-28T02:23:06Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [
+                {
+                  "number": 40569,
+                  "title": "[AutoPR @azure-arm-anyscale]-generated-from-SDK Generation - JS-7116348",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/pull/40569",
+                  "state": "OPEN",
+                  "mergedAt": null
+                }
+              ],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-12-28T02:23:06Z",
+                  "body": "This should have been resolved.",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41200#issuecomment-8136632860",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Tracked as a sub-issue of Azure/azure-sdk-for-js 41193. Source Finding - Scope: Mgmt (JS Management-Plane AutoPR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/40569 issuecomment-6515509165 ( issue comment:6515509165 , source= human ) - Triage verdict: confirm…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41201,
+              "title": "[Tooling] The reviewer points out that the CHANGELOG.md incorrectly documents the version update,...",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41201",
+              "state": "CLOSED",
+              "stateReason": "NOT_PLANNED",
+              "author": "MaryGao",
+              "assignees": [],
+              "labels": [
+                "Mgmt"
+              ],
+              "createdAt": "2026-12-22T10:47:48Z",
+              "updatedAt": "2026-12-28T02:24:58Z",
+              "closedAt": "2026-12-28T02:24:06Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [
+                {
+                  "number": 40448,
+                  "title": "[AutoPR @azure-arm-managednetworkfabric]-generated-from-SDK Generation - JS-7096714",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/pull/40448",
+                  "state": "OPEN",
+                  "mergedAt": null
+                }
+              ],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-12-28T02:24:06Z",
+                  "body": "This is a one-time issue with no more cases after that.",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41201#issuecomment-8136652352",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Tracked as a sub-issue of Azure/azure-sdk-for-js 41193. Source Finding - Scope: Mgmt (JS Management-Plane AutoPR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/40448 discussion r4356936107 ( review comment:4356936107 , source= human ) - Path: sdk/managednetwor…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41195,
+              "title": "[Changelog Tool] Evaluate major version bump and Breaking Changes entry for writable-to-readonly property changes",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41195",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "MaryGao",
+              "assignees": [
+                "skywing918",
+                "JialinHuang803"
+              ],
+              "labels": [
+                "Mgmt",
+                "needs-triage"
+              ],
+              "createdAt": "2026-12-22T05:11:21Z",
+              "updatedAt": "2026-12-28T02:22:17Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-12-25T04:50:14Z",
+                  "body": "Why this property becomes readonly: https://github.com/Azure/azure-rest-api-specs/pull/47308 anonated @visibility(Lifecycle.Read) on provisioningState. We should fix the changelog tool to detect and record writable-to-readonly breakings.",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41195#issuecomment-8056349919",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Context - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/41189 discussion r5008137223 ( @azure/arm-machinelearning 4.1.0 , where provisioningState on RegistryPrivateEndpointConnection / RegistryPrivateEndpointConnectionProperties changed from writable to readonly…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41194,
+              "title": "[Review Agent - CCR] Consume breaking-change approval status and only escalate unapproved breaking changes",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41194",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "MaryGao",
+              "assignees": [
+                "JialinHuang803"
+              ],
+              "labels": [
+                "Mgmt",
+                "needs-triage"
+              ],
+              "createdAt": "2026-12-22T05:11:21Z",
+              "updatedAt": "2026-12-25T03:47:38Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "JialinHuang803",
+                  "createdAt": "2026-12-25T03:47:38Z",
+                  "body": "Action item: Use single source of instructions for the mgmt-review workflow and CCR.",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41194#issuecomment-8055070059",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Context - Review System: Copilot Code Review (CCR) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/41189 discussion r5008137223 ( @azure/arm-machinelearning 4.1.0 , where provisioningState on RegistryPrivateEndpointConnection / RegistryPrivateEndpointConnectionP…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41196,
+              "title": "[Review Agent - Agentic Workflow] Allow same preview api-version across beta releases (api-version-not-newer false positive)",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41196",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "MaryGao",
+              "assignees": [
+                "kazrael2119"
+              ],
+              "labels": [
+                "Mgmt",
+                "needs-triage"
+              ],
+              "createdAt": "2026-12-22T05:14:42Z",
+              "updatedAt": "2026-12-24T07:45:32Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 41193,
+                "title": "[Epic] Any tooling issues found by triage agent",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/41193",
+                "state": "OPEN",
+                "subIssuesTotal": 12,
+                "subIssuesCompleted": 8
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [
+                {
+                  "number": 41199,
+                  "title": "[Mgmt Review] Allow same preview api-version across beta releases",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/pull/41199",
+                  "state": "OPEN",
+                  "mergedAt": null
+                }
+              ],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "kazrael2119",
+                  "createdAt": "2026-12-24T07:45:31Z",
+                  "body": "message for myself: When a new generation based on the same API version as the last stable release introduces breaking changes, need add a comment to review. This is not allowed, need update our aw.",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41196#issuecomment-8025447657",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Context - Review System: Agentic Workflow ( mgmt-reviewer ) - Review Comment: https://github.com/Azure/azure-sdk-for-js/pull/41155 discussion r4938828812 ( @azure/arm-cognitiveservices 9.1.0-beta.1 → 9.1.0-beta.2 , both targeting 2026-11-15-preview ). Problem The mgmt-reviewer a…"
+            }
+          ]
+        },
+        {
+          "epic": {
+            "number": 40248,
+            "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+            "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+            "state": "OPEN",
+            "subIssuesTotal": 13,
+            "subIssuesCompleted": 5
+          },
+          "epicItem": null,
+          "items": [
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 41243,
+              "title": "[mgmt-review] Track unexpected workflow review comments",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41243",
+              "state": "OPEN",
+              "stateReason": null,
+              "author": "JialinHuang803",
+              "assignees": [],
+              "labels": [
+                "Mgmt-EngSys",
+                "needs-triage"
+              ],
+              "createdAt": "2026-12-28T02:06:12Z",
+              "updatedAt": "2026-12-28T07:31:02Z",
+              "closedAt": null,
+              "mergedAt": null,
+              "isNew": true,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 40248,
+                "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+                "state": "OPEN",
+                "subIssuesTotal": 13,
+                "subIssuesCompleted": 5
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "github-actions",
+                  "createdAt": "2026-12-28T02:12:50Z",
+                  "body": "🎯 Agentic Issue Triage Summary: The mgmt-review agent flagged NetworkManagementClientOptionalParams.apiVersion in @azure/arm-network as a new public client option. That member is already inherited from ClientOptions in @azure-rest/core-client , so the finding is a reviewer false positive in the agentic workflow, not…",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/41243#issuecomment-8136424327",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Track unexpected comments from the mgmt-review agentic workflow. For each case, link the comment and record why it was unexpected and what the reviewer should do instead. 1. Inherited apiVersion flagged as a new client option Review comment on 41210 Why unexpected: NetworkManage…"
+            },
+            {
+              "repo": "Azure/azure-sdk-for-js",
+              "repoKey": "sdk",
+              "kind": "issue",
+              "number": 40925,
+              "title": "[JS mgmt] Avoid repeated ignore-links updates for new management SDKs",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/40925",
+              "state": "CLOSED",
+              "stateReason": "COMPLETED",
+              "author": "JialinHuang803",
+              "assignees": [
+                "JialinHuang803"
+              ],
+              "labels": [
+                "Mgmt-EngSys"
+              ],
+              "createdAt": "2026-11-27T05:56:11Z",
+              "updatedAt": "2026-12-30T09:03:09Z",
+              "closedAt": "2026-12-24T05:01:33Z",
+              "mergedAt": null,
+              "isNew": false,
+              "isEpic": false,
+              "parentEpic": {
+                "number": 40248,
+                "title": "Track end-to-end automation of the JavaScript SDK release workflow",
+                "url": "https://github.com/Azure/azure-sdk-for-js/issues/40248",
+                "state": "OPEN",
+                "subIssuesTotal": 13,
+                "subIssuesCompleted": 5
+              },
+              "subIssuesTotal": 0,
+              "subIssuesCompleted": 0,
+              "linkedPrs": [
+                {
+                  "number": 40935,
+                  "title": "[CI] Auto-resolve pnpm-lock.yaml merge conflicts on AutoPRs",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/pull/40935",
+                  "state": "MERGED",
+                  "mergedAt": "2026-12-08T02:11:54Z"
+                },
+                {
+                  "number": 6371,
+                  "title": "[typespec-ts] use search links for npm and API reference in generated README",
+                  "url": "https://github.com/Azure/typespec-azure/pull/6371",
+                  "state": "MERGED",
+                  "mergedAt": "2026-12-16T09:51:53Z"
+                }
+              ],
+              "closingIssues": [],
+              "recentComments": [
+                {
+                  "author": "kazrael2119",
+                  "createdAt": "2026-12-30T08:44:37Z",
+                  "body": "@JialinHuang803 , this issue has been fixed in emitter, I think we should update release tool to remove the step of adding readme links into ignore-links?",
+                  "url": "https://github.com/Azure/azure-sdk-for-js/issues/40925#issuecomment-8215378141",
+                  "kind": "comment"
+                }
+              ],
+              "bodyExcerpt": "Problem New management SDK READMEs link to npm and API-reference pages that may not exist before publication, requiring repeated additions to eng/ignore-links.txt and causing merge conflicts. Example: 40898. Options to consider 1. Use general links in generated READMEs, similar…"
+            }
+          ]
+        }
+      ],
+      "standaloneIssues": [
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 41248,
+          "title": "[Changelog Tool] Discuss whether changelog tool should report re-exported APIs",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/41248",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "kazrael2119",
+          "assignees": [],
+          "labels": [
+            "Mgmt-EngSys"
+          ],
+          "createdAt": "2026-12-28T07:55:43Z",
+          "updatedAt": "2026-12-28T08:01:24Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Background The changelog tool does not report newly re-exported APIs. For example, 41231 adds these exports: [code] Both appear in the API report, but neither appears in the changelog. Discussion Should newly re-exported public APIs be reported under Features Added ? If so, how…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 41247,
+          "title": "[Changelog Tool] Changelog tool should report changes between long-running and non-long-running operations",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/41247",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "kazrael2119",
+          "assignees": [],
+          "labels": [
+            "Mgmt-EngSys"
+          ],
+          "createdAt": "2026-12-28T07:48:21Z",
+          "updatedAt": "2026-12-28T07:56:34Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Background Modular libraries are not sensitive to transitions between LRO and non-LRO operations from a return-type compatibility perspective: PollerLike extends Promise , so existing await calls remain compatible. Problem The changelog tool does not report when an operation cha…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 40959,
+          "title": "[mgmt] Analyze if we still have un-deprecated track1 packages",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/40959",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "author": "kazrael2119",
+          "assignees": [
+            "kazrael2119",
+            "Copilot"
+          ],
+          "labels": [
+            "Mgmt"
+          ],
+          "createdAt": "2026-12-01T08:42:48Z",
+          "updatedAt": "2026-12-30T18:14:10Z",
+          "closedAt": "2026-12-30T18:14:10Z",
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 40960,
+              "title": "[mgmt] Track 1 npm deprecation audit",
+              "url": "https://github.com/Azure/azure-sdk-for-js/pull/40960",
+              "state": "CLOSED",
+              "mergedAt": null
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "| pacakge name | first track2 version | |---|---| | @azure/arm-advisor | 3.0.0 | | @azure/arm-analysisservices | 4.0.0 | | @azure/arm-apimanagement | 8.0.0 | | @azure/arm-appconfiguration | 3.0.0 | | @azure/arm-appservice | 10.0.0 | | @azure/arm-appservice-profile-2020-09-01-hyb…"
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "repoKey": "sdk",
+          "kind": "issue",
+          "number": 41185,
+          "title": "[JS mgmt] How to avoid reapprovals on pnpm-lock commits",
+          "url": "https://github.com/Azure/azure-sdk-for-js/issues/41185",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "JialinHuang803",
+          "assignees": [
+            "MaryGao"
+          ],
+          "labels": [
+            "Mgmt-EngSys"
+          ],
+          "createdAt": "2026-12-21T03:05:19Z",
+          "updatedAt": "2026-12-30T18:01:07Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "jeremymeng",
+              "createdAt": "2026-12-30T18:01:07Z",
+              "body": "I am thinking about remove the code owner entry for pnpm-lock.yaml file. We need a pipeline to at least run pnpm install and maybe build one package on latest main + PR changes before removing it.",
+              "url": "https://github.com/Azure/azure-sdk-for-js/issues/41185#issuecomment-8229880693",
+              "kind": "comment"
+            }
+          ],
+          "bodyExcerpt": "Problem Currently DRIs need to re-approve AutoPRs whenever a new commit is pushed to resolve or refresh pnpm-lock.yaml , even though no SDK code changed. Why this happens: 1. Org ruleset requires approval on the latest push: The Azure org-level ruleset azure-sdk-ruleset-pr-check…"
+        }
+      ],
+      "pullRequests": [],
+      "stats": {
+        "totalIssues": 15,
+        "newIssues": 3,
+        "updatedIssues": 12,
+        "closedIssues": 8,
+        "totalPrs": 0,
+        "newPrs": 0,
+        "mergedPrs": 0,
+        "closedPrs": 0,
+        "openPrs": 0,
+        "activeEpics": 2
+      }
+    },
+    {
+      "repo": "Azure/typespec-azure",
+      "repoKey": "typespec",
+      "labelFilter": "emitter:typescript",
+      "epicGroups": [],
+      "standaloneIssues": [
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 6541,
+          "title": "[typespec-ts] Reject \".\" and \"..\" as path parameter values",
+          "url": "https://github.com/Azure/typespec-azure/issues/6541",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "g2vinay",
+          "assignees": [],
+          "labels": [
+            "bug",
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-12-30T23:50:54Z",
+          "updatedAt": "2026-12-30T23:50:54Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": true,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Describe the bug Generated JavaScript clients accept . and .. as path parameter values, and the request can then go to a different resource than the one the caller named. - expandUrlTemplate encodes each value with encodeURIComponent , which leaves . and .. unchanged (urlTemplat…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 6177,
+          "title": "[typespec-ts] Consume TCGC LRO status metadata and operation ID",
+          "url": "https://github.com/Azure/typespec-azure/issues/6177",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "author": "JialinHuang803",
+          "assignees": [
+            "JialinHuang803"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-26T09:03:20Z",
+          "updatedAt": "2026-12-29T07:59:38Z",
+          "closedAt": "2026-12-29T07:59:38Z",
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 6070,
+              "title": "[JS/TS] Consume TCGC LRO status metadata and operation ID",
+              "url": "https://github.com/Azure/typespec-azure/pull/6070",
+              "state": "MERGED",
+              "mergedAt": "2026-12-29T07:59:36Z"
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "Clear and concise description of the problem The TypeScript emitter needs to consume the TCGC LRO metadata introduced for @lroStatusMetadata , propertySegments , and @lroOperationId so generated JavaScript/TypeScript LRO pollers expose this information without handwritten SDK cu…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "issue",
+          "number": 5313,
+          "title": "[typespec-ts] Spector Coverage Report",
+          "url": "https://github.com/Azure/typespec-azure/issues/5313",
+          "state": "OPEN",
+          "stateReason": null,
+          "author": "JialinHuang803",
+          "assignees": [
+            "JialinHuang803"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-08-26T08:20:12Z",
+          "updatedAt": "2026-12-28T01:15:05Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [
+            {
+              "number": 6091,
+              "title": "Add TypeScript Spector coverage for ARM examples",
+              "url": "https://github.com/Azure/typespec-azure/pull/6091",
+              "state": "MERGED",
+              "mergedAt": "2026-11-25T03:23:04Z"
+            },
+            {
+              "number": 6033,
+              "title": "Report blockers for LRO metadata Spector coverage",
+              "url": "https://github.com/Azure/typespec-azure/pull/6033",
+              "state": "CLOSED",
+              "mergedAt": null
+            },
+            {
+              "number": 5916,
+              "title": "[typespec-ts] Fix Spector report links for dynamically registered groups",
+              "url": "https://github.com/Azure/typespec-azure/pull/5916",
+              "state": "MERGED",
+              "mergedAt": "2026-11-06T02:20:32Z"
+            },
+            {
+              "number": 5833,
+              "title": "Add Spector coverage for 16 discriminated union extends scenarios",
+              "url": "https://github.com/Azure/typespec-azure/pull/5833",
+              "state": "MERGED",
+              "mergedAt": "2026-11-05T10:18:28Z"
+            },
+            {
+              "number": 5571,
+              "title": "Add Spector coverage for API-version override and void response replacement",
+              "url": "https://github.com/Azure/typespec-azure/pull/5571",
+              "state": "MERGED",
+              "mergedAt": "2026-09-30T15:41:29Z"
+            },
+            {
+              "number": 5411,
+              "title": "Add TypeScript Spector coverage for multipart and optional response bodies",
+              "url": "https://github.com/Azure/typespec-azure/pull/5411",
+              "state": "MERGED",
+              "mergedAt": "2026-09-07T10:56:52Z"
+            },
+            {
+              "number": 5343,
+              "title": "Add TypeScript Spector coverage for model visibility and operation groups",
+              "url": "https://github.com/Azure/typespec-azure/pull/5343",
+              "state": "MERGED",
+              "mergedAt": "2026-08-31T03:35:03Z"
+            }
+          ],
+          "closingIssues": [],
+          "recentComments": [],
+          "bodyExcerpt": "[typespec-ts] Spector Coverage Report — 2026-12-28 Auto-generated by the typespec-ts / Spector Coverage Report workflow. Summary | Package | Version | Total | ✅ Pass | ❌ Fail | 🔲 Not Implemented | Coverage | |---------|---------|------:|--------:|--------:|--------------------:…"
+        }
+      ],
+      "pullRequests": [
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6483,
+          "title": "[Swagger Linter Migration] Fix `no-query-in-post` for duplicate template-source warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6483",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T01:39:31Z",
+          "updatedAt": "2026-12-30T20:32:59Z",
+          "closedAt": "2026-12-30T20:32:46Z",
+          "mergedAt": "2026-12-30T20:32:46Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-30T19:46:16Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6483#pullrequestreview-6565507725",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related: 6468; epic 6438. Migration report: migration.md (latest published assessment; consolidated refresh deferred). Scenario With the normal HTTP/ARM imports and usings: [code] Report one warning for mode on submit , not two from checking both the endpoint and its template so…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6485,
+          "title": "[Swagger Linter Migration] Fix `lro-location-header` for duplicate template-source warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6485",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T03:23:32Z",
+          "updatedAt": "2026-12-29T22:13:03Z",
+          "closedAt": "2026-12-29T22:12:50Z",
+          "mergedAt": "2026-12-29T22:12:50Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-29T21:25:53Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6485#pullrequestreview-6551620045",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related 6469; parent epic 6438. Skip non-exposed operation-template sources, retaining warnings on concrete aliases and inherited generic-interface endpoints. No policy, defaults, message or diagnostic-target changes. Executed regression Canonical test: reports a project-templat…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6484,
+          "title": "[Swagger Linter Migration] Fix `use-model-request-body` for duplicate template-source warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6484",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T03:22:50Z",
+          "updatedAt": "2026-12-29T22:05:07Z",
+          "closedAt": "2026-12-29T22:04:55Z",
+          "mergedAt": "2026-12-29T22:04:55Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-29T21:25:06Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6484#pullrequestreview-6551610095",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related 6470 and epic 6438. Skip non-exposed operation-template sources before resolving request bodies, without changing body policy, diagnostic targets, or independent endpoint findings. Executed regression Owning test imports/usings omitted (including @typespec/http and using…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6487,
+          "title": "[Swagger Linter Migration] Fix `scope-path-segment-casing` for non-exposed template-route warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6487",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T03:37:53Z",
+          "updatedAt": "2026-12-29T22:02:52Z",
+          "closedAt": "2026-12-29T22:02:40Z",
+          "mergedAt": "2026-12-29T22:02:40Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-29T21:23:53Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6487#pullrequestreview-6551594613",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related 6471 and epic 6438. Check exposed operations' effective routes without warning on replaced template-source routes. Preserve canonical casing, operation targets, and per-occurrence warnings. Latest published assessment; consolidated refresh is deferred, not current-head c…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6486,
+          "title": "[Swagger Linter Migration] Fix `operation-missing-api-version` for duplicate template-source warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6486",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T03:37:25Z",
+          "updatedAt": "2026-12-29T22:02:51Z",
+          "closedAt": "2026-12-29T22:02:40Z",
+          "mergedAt": "2026-12-29T22:02:40Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-29T21:22:22Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6486#pullrequestreview-6551579558",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related 6472 and epic 6438. Skip non-exposed operation template sources while retaining inherited endpoints. Preserve Core's versioned namespace boundary and apiVersion: string parameter check (not ARM query/common-type-origin policy). Tested regression With the normal Core rule…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6070,
+          "title": "[JS/TS] Consume TCGC LRO status metadata and operation ID",
+          "url": "https://github.com/Azure/typespec-azure/pull/6070",
+          "state": "MERGED",
+          "isDraft": false,
+          "author": "iscai-msft",
+          "assignees": [
+            "JialinHuang803"
+          ],
+          "labels": [
+            "eng",
+            "lib:azure-http-specs",
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-11-12T17:16:14Z",
+          "updatedAt": "2026-12-29T07:59:48Z",
+          "closedAt": "2026-12-29T07:59:36Z",
+          "mergedAt": "2026-12-29T07:59:36Z",
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 6177,
+              "title": "[typespec-ts] Consume TCGC LRO status metadata and operation ID",
+              "url": "https://github.com/Azure/typespec-azure/issues/6177",
+              "state": "CLOSED",
+              "parentEpic": null
+            }
+          ],
+          "recentComments": [],
+          "bodyExcerpt": "Consumes the TCGC 0.74.0 LRO metadata features in @azure-tools/typespec-ts : - @lroStatusMetadata → SdkLroStatusMetadata ( 5677) - propertySegments ( 5927) - @lroOperationId → SdkLroServiceMetadata.operationId / SdkLroOperationIdMetadata ( 5782) Part of https://github.com/Azure/…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6478,
+          "title": "[Swagger Linter Migration] Fix inherited-operation diagnostics in `use-standard-error`",
+          "url": "https://github.com/Azure/typespec-azure/pull/6478",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-21T10:52:13Z",
+          "updatedAt": "2026-12-30T20:07:34Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-30T20:07:33Z",
+              "body": "Minor documentation changes",
+              "url": "https://github.com/Azure/typespec-azure/pull/6478#pullrequestreview-6565555583",
+              "kind": "review",
+              "reviewState": "CHANGES_REQUESTED"
+            }
+          ],
+          "bodyExcerpt": "For 6446. use-standard-error previously missed custom error responses on provider operations inherited from library interfaces: [code] This now reports a warning on the project-authored Operations interface. Separate interface customizations retain their own warnings; standard e…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6482,
+          "title": "[Swagger Linter Migration] Fix `no-query-in-point-op` for duplicate template-source warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6482",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-21T18:27:20Z",
+          "updatedAt": "2026-12-30T20:04:03Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-30T20:04:03Z",
+              "body": "Target the main branch",
+              "url": "https://github.com/Azure/typespec-azure/pull/6482#pullrequestreview-6537006089",
+              "kind": "review",
+              "reviewState": "CHANGES_REQUESTED"
+            }
+          ],
+          "bodyExcerpt": "Related: 6467; epic 6438. Migration report: migration.md (latest published assessment; consolidated refresh deferred). Scenario With the normal HTTP/ARM imports and usings: [code] Report one warning for expand on the exposed endpoint, not an additional warning for its template s…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6466,
+          "title": "[Swagger Linter Migration] Fix custom POST detection in `no-empty-post-response`",
+          "url": "https://github.com/Azure/typespec-azure/pull/6466",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-21T07:06:28Z",
+          "updatedAt": "2026-12-30T19:49:05Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-30T19:49:05Z",
+              "body": "Needs a documentation update, otherwise, lgtm",
+              "url": "https://github.com/Azure/typespec-azure/pull/6466#pullrequestreview-6565530861",
+              "kind": "review",
+              "reviewState": "COMMENTED"
+            }
+          ],
+          "bodyExcerpt": "For 6443. no-empty-post-response previously missed custom POST operations outside registered ARM resource operations: [code] This now reports a warning on start inside an ARM provider namespace. Synchronous 200 responses need a body; use 204 for an empty response. Recognized lon…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 5822,
+          "title": "[typespec-ts] remove `$DO_NOT_NORMALIZE$` for typespec-ts",
+          "url": "https://github.com/Azure/typespec-azure/pull/5822",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "kazrael2119",
+          "assignees": [
+            "MaryGao"
+          ],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-10-23T08:37:56Z",
+          "updatedAt": "2026-12-30T03:42:50Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 5807,
+              "title": "[typespec-ts] remove `$DO_NOT_NORMALIZE$` logic for typespec-ts emitter",
+              "url": "https://github.com/Azure/typespec-azure/issues/5807",
+              "state": "OPEN",
+              "parentEpic": null
+            }
+          ],
+          "recentComments": [],
+          "bodyExcerpt": "fixes https://github.com/Azure/typespec-azure/issues/5807"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6489,
+          "title": "[Swagger Linter Migration] Fix `no-response-body` for missed inherited-endpoint warnings",
+          "url": "https://github.com/Azure/typespec-azure/pull/6489",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T03:54:46Z",
+          "updatedAt": "2026-12-29T21:37:26Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-29T21:21:56Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6489#pullrequestreview-6551575219",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related: 6473 and epic 6438. Restore no-response-body warnings on exposed operations inherited from generic interfaces. Replace the broad template-instance predicate; preserve the existing interface guard, response policy, messages, targets, and enablement. Executed regression W…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6488,
+          "title": "[Swagger Linter Migration] Fix `use-api-version` for missed inherited-endpoint validation",
+          "url": "https://github.com/Azure/typespec-azure/pull/6488",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "msyyc",
+          "assignees": [],
+          "labels": [
+            "lib:azure-core",
+            "lib:tcgc",
+            "lib:azure-resource-manager",
+            "emitter:autorest",
+            "eng",
+            "int:azure-specs",
+            "meta:website",
+            "emitter:python",
+            "emitter:typescript",
+            "emitter:java",
+            "emitter:go",
+            "linter"
+          ],
+          "createdAt": "2026-12-22T03:53:44Z",
+          "updatedAt": "2026-12-29T21:21:00Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [],
+          "recentComments": [
+            {
+              "author": "markcowl",
+              "createdAt": "2026-12-29T21:21:00Z",
+              "body": "Submitted review (APPROVED)",
+              "url": "https://github.com/Azure/typespec-azure/pull/6488#pullrequestreview-6551565885",
+              "kind": "review",
+              "reviewState": "APPROVED"
+            }
+          ],
+          "bodyExcerpt": "Related 6474; parent epic 6438. Update the operation-template predicate so concrete inherited endpoints are checked. Preserve ARM common-parameter origin/scalar/exactly-one validation, diagnostic code/severity, targets, and defaults. The diagnostic now recommends standard Azure.…"
+        },
+        {
+          "repo": "Azure/typespec-azure",
+          "repoKey": "typespec",
+          "kind": "pr",
+          "number": 6499,
+          "title": "[typespec-ts] Support TCGC serviceConfigurations and serviceConfigurations.audience",
+          "url": "https://github.com/Azure/typespec-azure/pull/6499",
+          "state": "OPEN",
+          "isDraft": true,
+          "author": "MaryGao",
+          "assignees": [],
+          "labels": [
+            "emitter:typescript"
+          ],
+          "createdAt": "2026-12-23T07:09:50Z",
+          "updatedAt": "2026-12-24T09:43:13Z",
+          "closedAt": null,
+          "mergedAt": null,
+          "isNew": false,
+          "isEpic": false,
+          "parentEpic": null,
+          "subIssuesTotal": 0,
+          "subIssuesCompleted": 0,
+          "linkedPrs": [],
+          "closingIssues": [
+            {
+              "number": 6141,
+              "title": "[typespec-ts] Support paired endpoint/OAuth serviceConfigurations and Spector tests",
+              "url": "https://github.com/Azure/typespec-azure/issues/6141",
+              "state": "OPEN",
+              "parentEpic": {
+                "number": 5996,
+                "title": "[epic] Integrate TCGC LRO and auth changes into emitters and remove SDK customization",
+                "url": "https://github.com/Azure/typespec-azure/issues/5996",
+                "state": "OPEN",
+                "subIssuesTotal": 7,
+                "subIssuesCompleted": 2
+              }
+            }
+          ],
+          "recentComments": [],
+          "bodyExcerpt": "Closes 6141 Supersedes 6099 Part of 5996 (Background: 5537, 5710, 6189 / 6190) Summary Support TCGC serviceConfigurations and serviceConfigurations.audience ( @azureServiceConfigurations and @clientServiceAudience ) in @azure-tools/typespec-ts using an audience-only JS API surfa…"
+        }
+      ],
+      "stats": {
+        "totalIssues": 3,
+        "newIssues": 1,
+        "updatedIssues": 2,
+        "closedIssues": 1,
+        "totalPrs": 13,
+        "newPrs": 0,
+        "mergedPrs": 6,
+        "closedPrs": 0,
+        "openPrs": 7,
+        "activeEpics": 0
+      }
+    }
+  ],
+  "summaries": {
+    "executiveSummary": [
+      "Azure/azure-sdk-for-js (Mgmt-EngSys, Mgmt): 15 active issues (3 new, 12 updated, 8 closed) across 2 epics.",
+      "Azure/typespec-azure (emitter:typescript): 3 active issues (1 new, 1 closed) and 13 PRs (6 merged, 0 new, 7 open).",
+      "Notable merged PRs: #6483 ([Swagger Linter Migration] Fix `no-query-in-post` for duplicate template-source warnings); #6485 ([Swagger Linter Migration] Fix `lro-location-header` for duplicate template-source warnings); #6484 ([Swagger Linter Migration] Fix `use-model-request-body` for duplicate template-source warnings)."
+    ],
+    "itemSummaries": {
+      "Azure/azure-sdk-for-js#41207": "Closed this week (not_planned).",
+      "Azure/azure-sdk-for-js#41204": "Closed this week (not_planned).",
+      "Azure/azure-sdk-for-js#41203": "Closed this week (not_planned).",
+      "Azure/azure-sdk-for-js#41202": "Closed this week (not_planned). Latest from @JialinHuang803: This is by design and we didn't find any similar comments after that.",
+      "Azure/azure-sdk-for-js#41200": "Closed this week (duplicate). Linked PR: #40569 (open). Latest from @JialinHuang803: This should have been resolved.",
+      "Azure/azure-sdk-for-js#41201": "Closed this week (not_planned). Linked PR: #40448 (open). Latest from @JialinHuang803: This is a one-time issue with no more cases after that.",
+      "Azure/azure-sdk-for-js#41195": "Updated this week. Latest from @JialinHuang803: Why this property becomes readonly: https://github.com/Azure/azure-rest-api-specs/pull/47308 anonated @visibility(Lifecycle.Read) on provisioningState. We should fix the changelog tool to detect and record writable-to-readonly breakings.",
+      "Azure/azure-sdk-for-js#41194": "Updated this week. Latest from @JialinHuang803: Action item: Use single source of instructions for the mgmt-review workflow and CCR.",
+      "Azure/azure-sdk-for-js#41196": "Updated this week. Linked PR: #41199 (open). Latest from @kazrael2119: message for myself: When a new generation based on the same API version as the last stable release introduces breaking changes, need add a comment to review. This is not allowed, need update our aw.",
+      "Azure/azure-sdk-for-js#41243": "New issue filed by @JialinHuang803. Latest from @github-actions: 🎯 Agentic Issue Triage Summary: The mgmt-review agent flagged NetworkManagementClientOptionalParams.apiVersion in @azure/arm-network as a new public client option. That member is already inherited from ClientOptions in @azure-rest/core-client , so the finding is a reviewer false positive in the agentic workflow, not…",
+      "Azure/azure-sdk-for-js#40925": "Closed this week (completed). Linked PRs: #40935 (merged), #6371 (merged). Latest from @kazrael2119: @JialinHuang803 , this issue has been fixed in emitter, I think we should update release tool to remove the step of adding readme links into ignore-links?",
+      "Azure/azure-sdk-for-js#41248": "New issue filed by @kazrael2119. Background The changelog tool does not report newly re-exported APIs. For example, 41231 adds these exports: [code] Both appear in the API report, but neither appears in the changelog. Discussion Should newly re-exported public APIs be reported under Features Added ? If so, how…",
+      "Azure/azure-sdk-for-js#41247": "New issue filed by @kazrael2119. Background Modular libraries are not sensitive to transitions between LRO and non-LRO operations from a return-type compatibility perspective: PollerLike extends Promise , so existing await calls remain compatible. Problem The changelog tool does not report when an operation cha…",
+      "Azure/azure-sdk-for-js#40959": "Closed this week (completed). Linked PR: #40960 (closed).",
+      "Azure/azure-sdk-for-js#41185": "Updated this week. Latest from @jeremymeng: I am thinking about remove the code owner entry for pnpm-lock.yaml file. We need a pipeline to at least run pnpm install and maybe build one package on latest main + PR changes before removing it.",
+      "Azure/typespec-azure#6541": "New issue filed by @g2vinay. Describe the bug Generated JavaScript clients accept . and .. as path parameter values, and the request can then go to a different resource than the one the caller named. - expandUrlTemplate encodes each value with encodeURIComponent , which leaves . and .. unchanged (urlTemplat…",
+      "Azure/typespec-azure#6177": "Closed this week (completed). Linked PR: #6070 (merged).",
+      "Azure/typespec-azure#5313": "Updated this week. Linked PRs: #6091 (merged), #6033 (closed), #5916 (merged).",
+      "Azure/typespec-azure#6483": "Merged this week by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6485": "Merged this week by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6484": "Merged this week by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6487": "Merged this week by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6486": "Merged this week by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6070": "Merged this week by @iscai-msft.",
+      "Azure/typespec-azure#6478": "Active PR by @msyyc. Latest from @markcowl: Minor documentation changes",
+      "Azure/typespec-azure#6482": "Active PR by @msyyc. Latest from @markcowl: Target the main branch",
+      "Azure/typespec-azure#6466": "Active PR by @msyyc. Latest from @markcowl: Needs a documentation update, otherwise, lgtm",
+      "Azure/typespec-azure#5822": "Active PR by @kazrael2119.",
+      "Azure/typespec-azure#6489": "Active PR by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6488": "Active PR by @msyyc. Latest from @markcowl: Submitted review (APPROVED)",
+      "Azure/typespec-azure#6499": "Active draft PR by @MaryGao."
+    },
+    "aiMode": "deterministic-fallback",
+    "aiModel": null,
+    "aiNote": "GitHub Models call failed (Unexpected token 'O', \"OK\r\n\" is not valid JSON); used deterministic fallback."
+  }
+}

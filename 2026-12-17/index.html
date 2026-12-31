@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Triage Report — 2026-12-17</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0969da;
+      --new-bg: #dafbe1; --new-fg: #116329;
+      --updated-bg: #ddf4ff; --updated-fg: #0969da;
+      --merged-bg: #fbefff; --merged-fg: #8250df;
+      --closed-bg: #ffebe9; --closed-fg: #cf222e;
+      --draft-bg: #eaeef2; --draft-fg: #57606a;
+      --epic-bg: #fff8c5; --epic-fg: #9a6700;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --new-bg: #12261e; --new-fg: #3fb950;
+        --updated-bg: #13233a; --updated-fg: #58a6ff;
+        --merged-bg: #271a38; --merged-fg: #bc8cff;
+        --closed-bg: #321619; --closed-fg: #f85149;
+        --draft-bg: #21262d; --draft-fg: #8b949e;
+        --epic-bg: #2e2410; --epic-fg: #e3b341;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+    header.topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; line-height: 1.25; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    select, .btn-link {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      border-radius: 6px; padding: 6px 10px; font-size: 0.88rem; text-decoration: none;
+    }
+    .btn-link:hover { border-color: var(--accent); color: var(--accent); }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px; margin-bottom: 22px;
+    }
+    .kpi-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px;
+    }
+    .kpi-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.65rem; font-weight: 700; margin: 4px 0 2px; }
+    .kpi-sub { font-size: 0.82rem; color: var(--muted); }
+    .exec-card {
+      background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+      border-radius: 8px; padding: 16px 20px; margin-bottom: 22px;
+    }
+    .exec-card h2 { margin: 0 0 10px; font-size: 1.08rem; }
+    .exec-card ul { margin: 0; padding-left: 20px; }
+    .exec-card li { margin-bottom: 6px; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .filter-btn {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      border-radius: 999px; padding: 5px 13px; font-size: 0.85rem; cursor: pointer;
+    }
+    .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .repo-section {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 20px; margin-bottom: 24px;
+    }
+    .section-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+      gap: 10px; padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .section-header h2 { margin: 0; font-size: 1.25rem; }
+    .section-header h2 a { color: var(--text); text-decoration: none; }
+    .section-header h2 a:hover { color: var(--accent); text-decoration: underline; }
+    .section-sub { margin: 4px 0 0; color: var(--muted); font-size: 0.86rem; }
+    .section-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 999px;
+      padding: 3px 10px; font-size: 0.8rem; color: var(--muted);
+    }
+    .subsection { margin-top: 18px; }
+    .subsection h3 { margin: 0 0 12px; font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .epic-block {
+      border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px;
+      margin-bottom: 14px; background: var(--bg);
+    }
+    .epic-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .epic-title { font-weight: 600; color: var(--text); text-decoration: none; font-size: 1rem; }
+    .epic-title:hover { color: var(--accent); text-decoration: underline; }
+    .epic-progress { font-size: 0.82rem; color: var(--muted); }
+    .epic-summary { margin: 4px 0 10px; font-size: 0.9rem; color: var(--muted); }
+    .epic-items, .item-list { display: flex; flex-direction: column; gap: 10px; }
+    .item-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px;
+    }
+    .item-card.hidden { display: none; }
+    .item-header { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .item-title { font-weight: 600; color: var(--text); text-decoration: none; }
+    .item-title:hover { color: var(--accent); text-decoration: underline; }
+    .item-num { color: var(--muted); font-weight: 500; }
+    .item-summary { margin: 6px 0 8px; font-size: 0.92rem; }
+    .related-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; font-size: 0.85rem; }
+    .related-label { color: var(--muted); font-weight: 600; }
+    .related-link {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+      padding: 2px 8px; color: var(--accent); text-decoration: none;
+    }
+    .related-link:hover { text-decoration: underline; }
+    .item-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 0.8rem; color: var(--muted); }
+    .label-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .label-chip {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 999px;
+      padding: 1px 7px; font-size: 0.75rem;
+    }
+    .badge {
+      display: inline-block; padding: 2px 7px; border-radius: 999px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.03em;
+    }
+    .badge-new { background: var(--new-bg); color: var(--new-fg); }
+    .badge-updated, .badge-open { background: var(--updated-bg); color: var(--updated-fg); }
+    .badge-merged { background: var(--merged-bg); color: var(--merged-fg); }
+    .badge-closed { background: var(--closed-bg); color: var(--closed-fg); }
+    .badge-draft { background: var(--draft-bg); color: var(--draft-fg); }
+    .badge-epic { background: var(--epic-bg); color: var(--epic-fg); }
+    .mini-state { font-size: 0.72rem; font-weight: 600; padding: 1px 5px; border-radius: 4px; }
+    .state-open { background: var(--new-bg); color: var(--new-fg); }
+    .state-merged { background: var(--merged-bg); color: var(--merged-fg); }
+    .state-closed { background: var(--closed-bg); color: var(--closed-fg); }
+    .empty-note { color: var(--muted); font-style: italic; margin: 6px 0; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 0.82rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div>
+        <h1>Weekly Triage Report</h1>
+        <p class="subtitle">
+          Week ending <strong>2026-12-17</strong>
+          · Window: 2026-12-10 → 2026-12-17
+          · Deterministic summary
+        </p>
+      </div>
+      <div class="controls">
+        <a class="btn-link" href="../">Latest Report</a>
+        <select id="archive-select" aria-label="Select report week"><option value="../2026-12-17/" selected>2026-12-17 (7 SDK, 4 TS issues, 4 TS PRs)</option><option value="../2026-12-10/">2026-12-10 (8 SDK, 11 TS issues, 4 TS PRs)</option><option value="../2026-12-03/">2026-12-03 (7 SDK, 5 TS issues, 5 TS PRs)</option></select>
+        <a class="btn-link" href="./report.md">Markdown</a>
+        <a class="btn-link" href="./report.json">JSON</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">SDK JS Issues</div>
+        <div class="kpi-value">7</div>
+        <div class="kpi-sub">2 new · 5 updated · 3 closed</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">TypeSpec TS Issues</div>
+        <div class="kpi-value">4</div>
+        <div class="kpi-sub">1 new · 3 updated · 0 closed</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">TypeSpec TS PRs</div>
+        <div class="kpi-value">4</div>
+        <div class="kpi-sub">1 merged · 2 new · 3 open</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Active Epics</div>
+        <div class="kpi-value">2</div>
+        <div class="kpi-sub">Grouped across both repos</div>
+      </div>
+    </section>
+
+    <section class="exec-card">
+      <h2>Executive Summary</h2>
+      <ul>
+        <li>Azure/azure-sdk-for-js (Mgmt-EngSys, Mgmt): 7 active issues (2 new, 5 updated, 3 closed) across 2 epics.</li><li>Azure/typespec-azure (emitter:typescript): 4 active issues (1 new, 0 closed) and 4 PRs (1 merged, 2 new, 3 open).</li><li>Notable merged PRs: #6371 ([typespec-ts] use search links for npm and API reference in generated README).</li>
+      </ul>
+      <p class="subtitle" style="margin-top:8px;">Note: GitHub Models call failed (Unexpected token &#39;O&#39;, &quot;OK
+&quot; is not valid JSON); used deterministic fallback.</p>
+    </section>
+
+    <div class="filter-bar" role="group" aria-label="Filter items">
+      <button class="filter-btn active" data-filter="all" type="button">All items</button>
+      <button class="filter-btn" data-filter="new" type="button">New this week</button>
+      <button class="filter-btn" data-filter="updated" type="button">Updated</button>
+      <button class="filter-btn" data-filter="merged" type="button">Merged PRs</button>
+      <button class="filter-btn" data-filter="closed" type="button">Closed</button>
+    </div>
+
+    
+    <section class="repo-section" data-repo="sdk">
+      <div class="section-header">
+        <div>
+          <h2><a href="https://github.com/Azure/azure-sdk-for-js" target="_blank" rel="noopener noreferrer">Azure/azure-sdk-for-js</a></h2>
+          <p class="section-sub">Filter: <code>Mgmt-EngSys, Mgmt</code> · Active in past 7 days</p>
+        </div>
+        <div class="section-pills">
+          <span class="pill">7 issues (2 new, 3 closed)</span>
+          
+          <span class="pill">2 epics</span>
+        </div>
+      </div>
+
+      
+
+      <div class="subsection"><h3>Epics &amp; Grouped Issues</h3>
+    <div class="epic-block">
+      <div class="epic-header">
+        <span class="badge badge-epic">EPIC</span>
+        <a class="epic-title" href="https://github.com/Azure/azure-sdk-for-js/issues/40248" target="_blank" rel="noopener noreferrer">
+          #40248 Track end-to-end automation of the JavaScript SDK release workflow
+        </a>
+        <span class="mini-state state-open">OPEN</span>
+        <span class="epic-progress">3/11 completed</span>
+      </div>
+      
+      <div class="epic-items">
+        
+    <article class="item-card" data-status="new" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-new">NEW</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/41142" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#41142</span> [JS mgmt] Trigger mgmt-review agentic workflows when new commits are added
+        </a>
+      </div>
+      <p class="item-summary">New issue filed by @JialinHuang803.</p>
+      
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-15</span>
+        
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">Mgmt-EngSys</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="closed" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-closed">CLOSED</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/40801" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#40801</span> [JS] Ignore api-version checking in `playback` mode of test recorder
+        </a>
+      </div>
+      <p class="item-summary">Closed this week (completed). Linked PRs: #41020 (merged), #41019 (merged), #41018 (merged). Latest from @kazrael2119: close as completed</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/41020" target="_blank" rel="noopener noreferrer">#41020 [mgmt] add ignoreQueryParameter for storagemover testing files <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/41019" target="_blank" rel="noopener noreferrer">#41019 [mgmt] add ignoreQueryParameter for cognitiveservices testing files <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/41018" target="_blank" rel="noopener noreferrer">#41018 [mgmt] add ignoreQueryParameter for edgeactions testing files <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/41016" target="_blank" rel="noopener noreferrer">#41016 [mgmt] add ignoreQueryParameter for deviceregistry testing files <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/41002" target="_blank" rel="noopener noreferrer">#41002 [mgmt] add ignoredQueryParameters for existing test files <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/40804" target="_blank" rel="noopener noreferrer">#40804 Add support for ignored query parameters in CustomMatcherOptions <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/6220" target="_blank" rel="noopener noreferrer">#6220 update recorder helpers to ignore api-version in generated SDK tests <span class="mini-state state-merged">MERGED</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-16</span>
+        <span>1 update this week</span>
+        <span>Assignee: @skywing918, @kazrael2119</span>
+        <span class="label-list"><span class="label-chip">EngSys</span><span class="label-chip">Mgmt-EngSys</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="updated" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-updated">UPDATED</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/40925" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#40925</span> [JS mgmt] Avoid repeated ignore-links updates for new management SDKs
+        </a>
+      </div>
+      <p class="item-summary">Updated this week. Linked PRs: #40935 (merged), #6371 (merged). 3 recent updates; latest from @raych1: Link verification is a central EngSys policy and helps prevent broken links which may give customer the impression of low quality. /cc Ray Chen (@raych1) Laurent Mazuel (@lmazuel) I’d recommend handling links consistently across data-plane and management-plane packages. Either remove the links from both or replace the…</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/40935" target="_blank" rel="noopener noreferrer">#40935 [CI] Auto-resolve pnpm-lock.yaml merge conflicts on AutoPRs <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/6371" target="_blank" rel="noopener noreferrer">#6371 [typespec-ts] use search links for npm and API reference in generated README <span class="mini-state state-merged">MERGED</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-15</span>
+        <span>3 updates this week</span>
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">Mgmt-EngSys</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="closed" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-closed">CLOSED</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/40926" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#40926</span> [JS mgmt] How to detect Client name issues for JS ARM package at first beta release stage
+        </a>
+      </div>
+      <p class="item-summary">Closed this week (completed). Latest from @JialinHuang803: As talked offline, we would not take any action on the emitter or pipeline. We can consider adding suggestions into the naming skill. Current Client names of the ARM packages: arm-client-name-investigation.xlsx</p>
+      
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-10</span>
+        <span>1 update this week</span>
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">Mgmt-EngSys</span></span>
+      </div>
+    </article>
+      </div>
+    </div>
+    <div class="epic-block">
+      <div class="epic-header">
+        <span class="badge badge-epic">EPIC</span>
+        <a class="epic-title" href="https://github.com/Azure/azure-sdk-tools/issues/17476" target="_blank" rel="noopener noreferrer">
+          #17476 [SDK Release]: Automate changelog release date update for zero-touch SDK release
+        </a>
+        <span class="mini-state state-open">OPEN</span>
+        <span class="epic-progress">0/5 completed</span>
+      </div>
+      
+      <div class="epic-items">
+        
+    <article class="item-card" data-status="new" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-new">NEW</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/41144" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#41144</span> [Changelog] Use (Current) marker instead of release date in JS/TS changelog tool
+        </a>
+      </div>
+      <p class="item-summary">New issue filed by @tadelesh. 2 recent updates; latest from @JialinHuang803: We should confirm whether this applies to both mgmt and data planes.</p>
+      
+      
+      <div class="item-meta">
+        <span>by @tadelesh</span>
+        <span>Updated 2026-12-16</span>
+        <span>2 updates this week</span>
+        <span>Assignee: @skywing918</span>
+        <span class="label-list"><span class="label-chip">EngSys</span><span class="label-chip">Mgmt-EngSys</span><span class="label-chip">needs-triage</span></span>
+      </div>
+    </article>
+      </div>
+    </div></div>
+
+      <div class="subsection"><h3>Standalone Issues</h3><div class="item-list">
+    <article class="item-card" data-status="closed" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-closed">CLOSED</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/40937" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#40937</span> [JS] Prevent unnecessary Copilot comments on ARM SDK PRs
+        </a>
+      </div>
+      <p class="item-summary">Closed this week (completed). Linked PR: #41077 (merged).</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/41077" target="_blank" rel="noopener noreferrer">#41077 [Mgmt] Refine ARM SDK Copilot reviewer instructions to reduce noise on AutoPRs <span class="mini-state state-merged">MERGED</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-10</span>
+        
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">EngSys</span><span class="label-chip">Mgmt-EngSys</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="updated" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-updated">UPDATED</span>
+        <a class="item-title" href="https://github.com/Azure/azure-sdk-for-js/issues/40625" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#40625</span> [js-sdk-release-tool]Class property type-change reporting causes unexpected major version bumps for unchanged operation-group properties
+        </a>
+      </div>
+      <p class="item-summary">Updated this week. Linked PR: #40626 (open).</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/azure-sdk-for-js/pull/40626" target="_blank" rel="noopener noreferrer">#40626 Enhance breaking change detection for class property type changes in ChangelogGenerator <span class="mini-state state-open">OPEN</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @skywing918</span>
+        <span>Updated 2026-12-10</span>
+        
+        <span>Assignee: @skywing918</span>
+        <span class="label-list"><span class="label-chip">question</span><span class="label-chip">EngSys</span><span class="label-chip">Mgmt-EngSys</span></span>
+      </div>
+    </article></div></div>
+
+      
+    </section>
+    <section class="repo-section" data-repo="typespec">
+      <div class="section-header">
+        <div>
+          <h2><a href="https://github.com/Azure/typespec-azure" target="_blank" rel="noopener noreferrer">Azure/typespec-azure</a></h2>
+          <p class="section-sub">Filter: <code>emitter:typescript</code> · Active in past 7 days</p>
+        </div>
+        <div class="section-pills">
+          <span class="pill">4 issues (1 new, 0 closed)</span>
+          <span class="pill">4 PRs (1 merged, 3 open)</span>
+          
+        </div>
+      </div>
+
+      
+
+      
+
+      <div class="subsection"><h3>Standalone Issues</h3><div class="item-list">
+    <article class="item-card" data-status="new" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-new">NEW</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/issues/6333" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#6333</span> [JS] Remove handwritten LRO result customizations and migrate SDKs to @clientLroResult
+        </a>
+      </div>
+      <p class="item-summary">New issue filed by @JiaqiZhang-Dev. Summary Track downstream JavaScript/TypeScript (Modular) SDK migration and handwritten LRO customization removal following 5837 and @azure-tools/typespec-ts@0.58.2 . Context &amp; Prerequisites - Tracker: 5944 / 5996 - TCGC / Core change: 5837 (released in @azure-tools/typespec-clie…</p>
+      
+      
+      <div class="item-meta">
+        <span>by @JiaqiZhang-Dev</span>
+        <span>Updated 2026-12-14</span>
+        
+        <span>Assignee: @l0lawrence, @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="updated" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-updated">UPDATED</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/issues/6251" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#6251</span> [typespec-ts] Export provider namespace and resource types to SDK metadata file
+        </a>
+      </div>
+      <p class="item-summary">Updated this week. Linked PR: #6257 (merged). 2 recent updates; latest from @skywing918: Check if js sdk release tool needs any changes or not. I checked js-sdk-release-tools . No changes are needed. The release tools invoke the TypeSpec emitter and do not rewrite metadata.json afterward. The existing API-version reader only uses apiVersion and apiVersions , so the new field does not affect its behavior.</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/typespec-azure/pull/6257" target="_blank" rel="noopener noreferrer">#6257 [tcgc] Expose ARM resourceProviders metadata on SdkPackage <span class="mini-state state-merged">MERGED</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @tadelesh</span>
+        <span>Updated 2026-12-14</span>
+        <span>2 updates this week</span>
+        <span>Assignee: @skywing918, @kazrael2119</span>
+        <span class="label-list"><span class="label-chip">feature</span><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="updated" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-updated">UPDATED</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/issues/5313" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#5313</span> [typespec-ts] Spector Coverage Report
+        </a>
+      </div>
+      <p class="item-summary">Updated this week. Linked PRs: #6091 (merged), #6033 (closed), #5916 (merged).</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/typespec-azure/pull/6091" target="_blank" rel="noopener noreferrer">#6091 Add TypeScript Spector coverage for ARM examples <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/6033" target="_blank" rel="noopener noreferrer">#6033 Report blockers for LRO metadata Spector coverage <span class="mini-state state-closed">CLOSED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/5916" target="_blank" rel="noopener noreferrer">#5916 [typespec-ts] Fix Spector report links for dynamically registered groups <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/5833" target="_blank" rel="noopener noreferrer">#5833 Add Spector coverage for 16 discriminated union extends scenarios <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/5571" target="_blank" rel="noopener noreferrer">#5571 Add Spector coverage for API-version override and void response replacement <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/5411" target="_blank" rel="noopener noreferrer">#5411 Add TypeScript Spector coverage for multipart and optional response bodies <span class="mini-state state-merged">MERGED</span></a><a class="related-link" href="https://github.com/Azure/typespec-azure/pull/5343" target="_blank" rel="noopener noreferrer">#5343 Add TypeScript Spector coverage for model visibility and operation groups <span class="mini-state state-merged">MERGED</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-14</span>
+        
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="updated" data-kind="issue">
+      <div class="item-header">
+        <span class="badge badge-updated">UPDATED</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/issues/6177" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#6177</span> [typespec-ts] Consume TCGC LRO status metadata and operation ID
+        </a>
+      </div>
+      <p class="item-summary">Updated this week. Linked PR: #6070 (open).</p>
+      <div class="related-row"><span class="related-label">Linked PRs:</span> <a class="related-link" href="https://github.com/Azure/typespec-azure/pull/6070" target="_blank" rel="noopener noreferrer">#6070 [JS/TS] Consume TCGC LRO status metadata and operation ID <span class="mini-state state-open">OPEN</span></a></div>
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-10</span>
+        
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article></div></div>
+
+      <div class="subsection"><h3>Pull Requests</h3><div class="item-list">
+    <article class="item-card" data-status="merged" data-kind="pr">
+      <div class="item-header">
+        <span class="badge badge-merged">MERGED</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/pull/6371" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#6371</span> [typespec-ts] use search links for npm and API reference in generated README
+        </a>
+      </div>
+      <p class="item-summary">Merged this week by @JialinHuang803. 5 recent updates; latest from @MaryGao: Submitted review (APPROVED)</p>
+      
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-16</span>
+        <span>5 updates this week</span>
+        
+        <span class="label-list"><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="new" data-kind="pr">
+      <div class="item-header">
+        <span class="badge badge-new">NEW PR</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/pull/6449" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#6449</span> [typespec-ts] Respect @access(Access.internal) on operations and internal-only types
+        </a>
+      </div>
+      <p class="item-summary">Opened this week by @JialinHuang803. 4 recent updates; latest from @pkg-pr-new: Open in StackBlitz @azure-tools/typespec-autorest [code] @azure-tools/typespec-azure-examples [code] @azure-tools/typespec-azure-resource-manager [code] @azure-tools/typespec-azure-rulesets [code] @azure-tools/typespec-client-generator-core [code] @azure-tools/typespec-ts [code] commit: fc3cee1</p>
+      
+      
+      <div class="item-meta">
+        <span>by @JialinHuang803</span>
+        <span>Updated 2026-12-17</span>
+        <span>4 updates this week</span>
+        
+        <span class="label-list"><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="open" data-kind="pr">
+      <div class="item-header">
+        <span class="badge badge-open">OPEN PR</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/pull/6070" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#6070</span> [JS/TS] Consume TCGC LRO status metadata and operation ID
+        </a>
+      </div>
+      <p class="item-summary">Active PR by @iscai-msft. Latest from @copilot-pull-request-reviewer: 🟡 Changes recommended A truthiness guard skips decoding valid falsy response values, leaving zero timestamps as numbers and empty base64 bytes as strings instead of their expected types. 1 open issue - Falsy response values bypass deseria…</p>
+      
+      <div class="related-row"><span class="related-label">Closes:</span> <a class="related-link" href="https://github.com/Azure/typespec-azure/issues/6177" target="_blank" rel="noopener noreferrer">#6177 [typespec-ts] Consume TCGC LRO status metadata and operation ID</a></div>
+      <div class="item-meta">
+        <span>by @iscai-msft</span>
+        <span>Updated 2026-12-17</span>
+        <span>1 update this week</span>
+        <span>Assignee: @JialinHuang803</span>
+        <span class="label-list"><span class="label-chip">eng</span><span class="label-chip">lib:azure-http-specs</span><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article>
+    <article class="item-card" data-status="open" data-kind="pr">
+      <div class="item-header">
+        <span class="badge badge-open">OPEN PR</span>
+        <a class="item-title" href="https://github.com/Azure/typespec-azure/pull/5822" target="_blank" rel="noopener noreferrer">
+          <span class="item-num">#5822</span> [typespec-ts] remove `$DO_NOT_NORMALIZE$` for typespec-ts
+        </a>
+      </div>
+      <p class="item-summary">Active PR by @kazrael2119.</p>
+      
+      <div class="related-row"><span class="related-label">Closes:</span> <a class="related-link" href="https://github.com/Azure/typespec-azure/issues/5807" target="_blank" rel="noopener noreferrer">#5807 [typespec-ts] remove `$DO_NOT_NORMALIZE$` logic for typespec-ts emitter</a></div>
+      <div class="item-meta">
+        <span>by @kazrael2119</span>
+        <span>Updated 2026-12-14</span>
+        
+        <span>Assignee: @MaryGao</span>
+        <span class="label-list"><span class="label-chip">emitter:typescript</span></span>
+      </div>
+    </article></div></div>
+    </section>
+
+    <footer>
+      Generated at 2026-12-17T06:51:01.295Z · Only items active in the past 7 days are included.
+    </footer>
+  </div>
+  <script>
+    const sel = document.getElementById("archive-select");
+    if (sel) {
+      sel.addEventListener("change", () => {
+        if (sel.value) window.location.href = sel.value;
+      });
+    }
+    const buttons = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll(".item-card");
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        buttons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.getAttribute("data-filter");
+        cards.forEach((card) => {
+          const st = card.getAttribute("data-status");
+          card.classList.toggle("hidden", f !== "all" && st !== f);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
